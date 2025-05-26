@@ -96,4 +96,4 @@ Resultado de la ejecución:
 
 # Ejecutar MongoDB
 
-Paso 5 - Identificar nuetro 'init system'
+Paso 5 - Identificar nuetro _init system_
