@@ -17,6 +17,7 @@ Como puedes observar el link te redirige al apartado indicado, para realizar la 
 Al momento de redacción de esta wiki, MongoDB 8.0 Community Edition, soporta tres versiones específicas de la distribución de Ubuntu.
 
 ![2](https://github.com/user-attachments/assets/286ff781-692f-467d-a844-e5c64a5dcd03)
+
 Para poder instalar MongoDB debes asegurarte de tener una de estas versiones, para saber con que versión está corriendo tu sistema, ejecuta el siguiente comando, desde una terminal:
 
 ```
@@ -32,7 +33,7 @@ En nuestro caso estamos usando la versión 24.04 LTS por lo que sí podemos proc
 
 Una vez identificada nuestra versión, vamos a ejecutar las instrucciones de la documentación oficial para poder instalar MongoDB.
 
-1. Importar la llave pública
+### 1. Importar la llave pública
 
 ![4](https://github.com/user-attachments/assets/4269da8b-69c6-45cd-ae10-4dc7dd25e936)
 
@@ -40,23 +41,23 @@ Desde una terminal vamos ejecutar las siguientes instrucciones:
 ```
 sudo apt-get install gnupg curl
 ```
-### Resultado de la ejecución:
+Resultado de la ejecución:
 
 ![5](https://github.com/user-attachments/assets/4386e738-a53d-4475-a138-3b26b2fe83d3)
 
-Ahora importamos la llave pública de MongoDB
+Ahora importamos la llave pública de MongoDB, para ello ejecutamos el siguiente comando:
 ```
 curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | \
    sudo gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg \
    --dearmor
 ```
-### Resultado de la ejecución:
+Resultado de la ejecución:
 
 ![6](https://github.com/user-attachments/assets/bd38f419-300b-4635-863a-f6b65a5252dc)
 
-2. Creamos el archivo de lista
+### 2. Creamos el archivo de lista
 
-Para crear el archivo de lista debemos usar el comando que corresponda con nusetra version del sistema.
+Para crear el archivo de lista debemos usar el comando que corresponda con nuestra versión del sistema.
  
 ![7](https://github.com/user-attachments/assets/68991610-dde7-4c66-8c2c-1527341c2db0)
 
@@ -65,26 +66,27 @@ En nuestro caso estamos usando la versión '24.04 LTS', así que usaremos el sig
 echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
 ```
 
-### Resultado de la ejecución:
+Resultado de la ejecución:
 
 ![8](https://github.com/user-attachments/assets/4a46e9be-b3bb-4203-8fb5-0df68bcaf410)
 
-3. Recargar la base de datos del paquete
+### 3. Recargar la base de datos del paquete
 
 Para recargar la base de datos del paquete ejecutamos el siguiente comando:
 ```
 sudo apt-get update
 ```
 
-### Resultado de la ejecución
+Resultado de la ejecución
 
 ![9](https://github.com/user-attachments/assets/aa272c3e-8974-4507-8e85-2d09332e8c12)
 
-4. Instalar MongoDB
+### 4. Instalar MongoDB
 
-Para instalar la versión estable más reciente de MongoDB, ejecutamos la siguiente linea:
+Si queremos instalar una versión específica de MongoDB, damos clic a la otra pestaña, la cual nos dará la información para completar el proceso de esa manera. En este caso instalaremos la versión estable más reciente de MongoDB, ejecutando la siguiente linea:
 
 ![10](https://github.com/user-attachments/assets/270f9502-e016-45de-ad9d-40f6a69c73ac)
+
 ```
 sudo apt-get install -y mongodb-org
 ```
@@ -92,4 +94,3 @@ sudo apt-get install -y mongodb-org
 
 ![11](https://github.com/user-attachments/assets/fc8cc192-495e-4cf6-ae3c-14c23d97dd0f)
 
-Si queremos instalar una versión específica de MongoDB, damos click a la otra pestaña, la cual nos dará la información para completar el proceso de esa manera. 
