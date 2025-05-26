@@ -96,4 +96,19 @@ Resultado de la ejecución:
 
 # Ejecutar MongoDB
 
-Paso 5 - Identificar nuetro _init system_
+Una vez instalado MongoDB, vamos a ejecutar el proceso de MongoDB.
+
+## Paso 5 - Identificar nuetro _init system_
+
+Primero debemos identificar cual es el _init system_ de nuestro sistema operativo. Las versiones más recientes de Linux usan _systemd_, pero para conocer exactamente la que usa nuestro sistema operativo debemos ejecutar el siguiente comando desde la terminal:
+
+```
+ps --no-headers -o comm 1
+```
+Resultado de la ejecución
+![image](https://github.com/user-attachments/assets/343919a3-92ea-4642-b54b-b1a5841d0fbc)
+
+Dependiendo de la salida, _systemd_ o _system v init_ escogemos el apartado adecuado en la página de la documentación. Como nuestra salida fue "'systemd", escogeremos el apartado de systemd (systemctl)
+[Imagen 13]
+
+## Paso 6 -
