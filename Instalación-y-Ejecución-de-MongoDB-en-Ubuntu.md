@@ -26,3 +26,27 @@ O si tienes interfaz de usuario puedes dirigirte a Sistema > Acerca De, para as�
 ![3](https://github.com/user-attachments/assets/ae687e4a-9f54-4817-9616-fae51302b905)
 
 En nuestro caso estamos usando la versión `24.04 LTS` por lo que sí podemos proceder con la instalación. 
+
+## Paso 3 - Ejecutar las instrucciones
+
+Una vez identificada nuestra versión, vamos a ejecutar las instrucciones de la documentación oficial para poder instalar MongoDB.
+
+1. Importar la llave pública
+![4](https://github.com/user-attachments/assets/4269da8b-69c6-45cd-ae10-4dc7dd25e936)
+
+Desde una terminal vamos ejecutar las siguientes instrucciones:
+```
+sudo apt-get install gnupg curl
+```
+### Resultado de la ejecución:
+![5](https://github.com/user-attachments/assets/4386e738-a53d-4475-a138-3b26b2fe83d3)
+
+Ahora importamos la llave pública de MongoDB
+```
+curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | \
+   sudo gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg \
+   --dearmor
+```
+### Resultado de la ejecución:
+![6](https://github.com/user-attachments/assets/bd38f419-300b-4635-863a-f6b65a5252dc)
+
