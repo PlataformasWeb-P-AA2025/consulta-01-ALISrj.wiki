@@ -83,7 +83,7 @@ Resultado de la ejecución
 
 ### 4. Instalar MongoDB
 
-Si queremos instalar una versión específica de MongoDB, damos clic a la otra pestaña, la cual nos dará la información para completar el proceso de esa manera. En este caso instalaremos la versión estable más reciente de MongoDB, ejecutando la siguiente linea:
+Si queremos instalar una versión específica de MongoDB, damos clic a la otra pestaña, la cual nos dará la información para completar el proceso de esa manera. En este caso instalaremos la versión estable más reciente de MongoDB, ejecutando la siguiente línea:
 
 ![10](https://github.com/user-attachments/assets/270f9502-e016-45de-ad9d-40f6a69c73ac)
 
@@ -96,3 +96,4 @@ Resultado de la ejecución:
 
 # Ejecutar MongoDB
 
+Paso 5 - Identificar nuetro 'init system'
