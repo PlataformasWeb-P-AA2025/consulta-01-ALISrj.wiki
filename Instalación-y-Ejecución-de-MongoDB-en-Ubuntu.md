@@ -90,7 +90,7 @@ Si queremos instalar una versión específica de MongoDB, damos clic a la otra p
 ```
 sudo apt-get install -y mongodb-org
 ```
-### Resultado de la ejecución:
+Resultado de la ejecución:
 
 ![11](https://github.com/user-attachments/assets/fc8cc192-495e-4cf6-ae3c-14c23d97dd0f)
 
