@@ -106,6 +106,7 @@ Primero debemos identificar cual es el _init system_ de nuestro sistema operativ
 ps --no-headers -o comm 1
 ```
 Resultado de la ejecución
+
 ![image](https://github.com/user-attachments/assets/343919a3-92ea-4642-b54b-b1a5841d0fbc)
 
 Dependiendo de la salida, "_systemd_" o "_system v init_" escogemos el apartado adecuado en la página de la documentación. Como nuestra salida fue "'systemd", escogeremos el apartado de systemd (systemctl)
@@ -115,7 +116,7 @@ Dependiendo de la salida, "_systemd_" o "_system v init_" escogemos el apartado 
 
 ## Paso 6 - Seguir las instrucciones
 
-1. Iniciar el proceso de MongoDB
+### 1. Iniciar el proceso de MongoDB
 
 ![image](https://github.com/user-attachments/assets/fbf0c25b-d14a-4ccf-ba80-59449b481eff)
 
@@ -127,15 +128,14 @@ sudo systemctl start mongod
 ```
 
 Resultado de la ejecución:
+
 ![image](https://github.com/user-attachments/assets/04d560d7-7921-4b0b-88b0-aacb1a139a07)
 
-2. Verificar que MondoDB se está ejecutando correctamente
+### 2. Verificar que MondoDB se está ejecutando correctamente
 
 ![image](https://github.com/user-attachments/assets/d7d4f2bf-371b-4e4d-9e16-5682aa29e17c)
 
 A través del siguiente comando nos aseguraremos que MongoDB se está ejecutando correctamente:
-
-![image](https://github.com/user-attachments/assets/6ac9f206-cd4d-4d5e-9fde-2519a7e7653a)
 
 ```
 sudo systemctl status mongod
@@ -145,3 +145,18 @@ Si está ejecutandose correctamente, la salida se verá de la siguiente manera:
 
 ![image](https://github.com/user-attachments/assets/01185c9a-b559-4dd9-ad06-c1aac468f012)
 
+Felicidades ya tienes instalado y ene ejecución MongoDB!!!
+
+## Comando adicionales
+
+- Parar el proceso de MongoDB
+
+```
+sudo systemctl stop mongod
+```
+
+- Reiniciar el proceso de MongoDB
+
+```
+sudo systemctl restart mongod
+```
