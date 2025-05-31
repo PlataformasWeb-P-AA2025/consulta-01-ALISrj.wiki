@@ -55,6 +55,8 @@ Para instalar Mongo Compass accedemos a la [documentación oficial](https://www.
 
 Si vamos a instalar Mongo Compass en Ubunto o Debian, debemos escoger el apartado .deb.
 
+![image](https://github.com/user-attachments/assets/a1d69f5d-9268-441a-a075-400e1fbfdf96)
+
 Verificamos los requisitos del sistema y ejecutamos en la terminal:
 
 ```
