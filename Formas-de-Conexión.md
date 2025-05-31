@@ -8,7 +8,7 @@ Si estás haciendo estos pasos, justo después de haber completado todos los pas
 
 Para verificar que MongoDB está instalado:
 ```
-mongod -- version
+mongod --version
 ```
 Para levantar y verificar la ejecución de MongoDB:
 ```
@@ -39,6 +39,6 @@ mongosh
 
 ![image](https://github.com/user-attachments/assets/28d5fca1-4870-4362-b082-5babebdb3e1b)
 
-Podemos ver como mongosh se está ejecutando con la versión 2.5.1 usando el mongod con la versión 8.0.9.
+Podemos ver como mongosh se está ejecutando con la versión 2.5.1 usando mongod con la versión 8.0.9.
 
 Podemos empezar a ejecutar comandos de MongoDB, para crear y administrar bases de datos!!!
