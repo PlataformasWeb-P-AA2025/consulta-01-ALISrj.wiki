@@ -1,6 +1,6 @@
 Índice
 
-1. [Índice](Índice)
+1. [Índice](Home)
 2. [Instalación y Ejecución de MongoDB en Ubuntu](Instalación-y-Ejecución-de-MongoDB-en-Ubuntu)
 
 Para poder establecer una conexión y crear base de datos existen dos formas, una mediante la terminal (mongosh) y la otra con una herramienta con interfaz de usuario de los mismos creadores de mongo (Mongo Compass). Ambas herramientas tienen la misma utilidad, con la diferencia que una trabaja solo en la terminal y la otra viene con interfaz gráfica, abordaremos las dos opciones:
