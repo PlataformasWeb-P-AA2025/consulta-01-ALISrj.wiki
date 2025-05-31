@@ -1,6 +1,6 @@
 Índice
 
-1. [Índice](Índice)
+1. [Índice](Home)
 3. [Formas de Conexión](Formas-de-Conexión)
 
 En la siguiente wiki abordaremos el proceso que hay que seguir para la instalacion y puesta en marcha de MongoDB. La propia herramienta se define como "una base de datos de documentos que ofrece una gran escalabilidad y flexibilidad, y un modelo de consultas e indexación avanzado."
