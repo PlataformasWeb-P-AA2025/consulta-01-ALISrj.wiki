@@ -1,1 +1,3 @@
-Welcome to the consulta-01-ALISrj wiki!
+Indice
+
+1. [Instalación y Ejecucion de MongoDB en Ubuntu][Instalación-y-Ejecucion-de-MongoDB-en-Ubuntu]
