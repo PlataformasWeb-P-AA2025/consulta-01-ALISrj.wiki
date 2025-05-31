@@ -42,3 +42,36 @@ mongosh
 Podemos ver como mongosh se está ejecutando con la versión 2.5.1 usando mongod con la versión 8.0.9.
 
 Podemos empezar a ejecutar comandos de MongoDB, para crear y administrar bases de datos!!!
+
+## Mongo Compass
+
+1. Acceder a la documentación Oficial
+
+Para instalar Mongo Compass accedemos a la [documentación oficial](https://www.mongodb.com/docs/compass/current/install/?msockid=02b89363185366ca3d8486f6194f6744), y nos ubicamos en el apartado de Linux.
+
+![image](https://github.com/user-attachments/assets/34b1b74c-92e8-47b1-8422-97fb01b5a80d)
+
+2. Descargar e Instalar Mongo Compass
+
+Si vamos a instalar Mongo Compass en Ubunto o Debian, debemos escoger el apartado .deb.
+
+Verificamos los requisitos del sistema y ejecutamos en la terminal:
+
+```
+wget https://downloads.mongodb.com/compass/mongodb-compass_1.45.4_amd64.deb
+sudo apt install ./mongodb-compass_1.45.4_amd64.deb
+```
+
+![image](https://github.com/user-attachments/assets/02c31930-b193-4ecd-9531-833d5ca73b04)
+
+3. Ejecutar Mongo Compass
+
+Para ejecutar Mongo Compass, tenemos dos opciones, buscar la aplicación en el sistema, o ejecutar:
+```
+mongodb-compass
+```
+
+![image](https://github.com/user-attachments/assets/41d08ae1-b477-4f8d-9adb-c955a7e53bc6)
+
+Ya podemos usar Mongo Compass, para crear y administrar bases de datos
+
